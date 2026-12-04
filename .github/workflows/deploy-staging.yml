@@ -9,8 +9,8 @@ env:
   ###############################################
   ### Replace <username> with GitHub username ###
   ###############################################
-  DOCKER_IMAGE_NAME: ty-ph-azure-ttt
-  AZURE_WEBAPP_NAME: ty-ph-ttt-app
+  DOCKER_IMAGE_NAME: ty-ph
+  AZURE_WEBAPP_NAME: ty-ph
   ###############################################
 
 jobs:
